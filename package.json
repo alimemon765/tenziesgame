@@ -1,5 +1,6 @@
 {
   "name": "tenzies-project",
+  "homepage":"https://alimemon765.github.io/tenziesgame/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,10 +8,11 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy":"npm run build ",
+    "deploy":"gh-pages -d dist"
   },
   "dependencies": {
-    "gh-pages": "^6.3.0",
     "nanoid": "^5.1.5",
     "react": "^19.1.1",
     "react-confetti": "^6.4.0",
